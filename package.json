@@ -1,0 +1,16 @@
+{
+  "name": "load-speed-insights",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev:ui": "bun run --cwd apps/web dev",
+    "dev:api": "bun run --cwd apps/web start:api",
+    "dev": "bun run dev:ui & bun run dev:api",
+    "cli": "bun run apps/cli/cli.ts",
+    "postinstall": "bunx playwright install"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ]
+}

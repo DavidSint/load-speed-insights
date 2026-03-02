@@ -1,0 +1,13 @@
+{
+  "name": "@load-speed/core",
+  "version": "1.0.0",
+  "main": "src/index.ts",
+  "type": "module",
+  "dependencies": {
+    "playwright": "^1.40.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/bun": "^1.0.0"
+  }
+}

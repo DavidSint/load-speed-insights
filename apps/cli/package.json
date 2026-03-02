@@ -1,0 +1,14 @@
+{
+  "name": "@load-speed/cli",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "load-speed": "./cli.ts"
+  },
+  "dependencies": {
+    "@load-speed/core": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
